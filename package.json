@@ -1,0 +1,9 @@
+{
+  "name": "cognivexa-innovations-new-year-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium interactive New Year experience for Cognivexa Innovations",
+  "scripts": {
+    "dev": "echo \"Tailwind and animation libraries are loaded by CDN. Start Flask with: python app.py\""
+  }
+}
